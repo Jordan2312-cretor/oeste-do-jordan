@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Far West Tours – Viagem ao Velho Oeste do Texas</title>
+
+  <!-- Fonte Western -->
+  <link href="https://fonts.googleapis.com/css2?family=Stardos+Stencil&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+
+ <header style="position: relative; padding: 15px;">
+  <img src="img/Estrela_d´Oeste.png" alt="Logo Far West Tours" style="height: 60px; width: auto; position: absolute; top: 15px; left: 15px;">
+  
+  <div style="text-align: center;">
+    <h1 style="font-family: 'Stardos Stencil', cursive; margin: 0; font-size: 2.5rem; color: #ebeae9;">Far West Tours</h1>
+    <p style="margin: 5px 0 0; font-size: 1.1rem; color: #f1efee;">Explore os marcos históricos do Velho Oeste no Texas</p>
+  </div>
+</header>
+
+
+  <section class="pontos-turisticos">
+    <h2>Pontos Turísticos Históricos</h2>
+    <div class="cards">
+      <!-- Exemplo de card -->
+      <div class="card">
+        <img src="img/image1.jpg" alt="The Alamo">
+        <h3>The Alamo</h3>
+        <p><strong>Cidade:</strong> San Antonio</p>
+        <p>Famosa missão onde ocorreu a histórica Batalha de 1836, símbolo da resistência texana.</p>
+      </div>
+
+      <!-- Adicione os outros 4 pontos turísticos -->
+      <div class="card">
+        <img src="img/image2.jpg" alt="Fort Worth Stockyards">
+        <h3>Fort Worth Stockyards</h3>
+        <p><strong>Cidade:</strong> Fort Worth</p>
+        <p>Antigo centro de comércio de gado, preserva o espírito cowboy com shows e rodeios.</p>
+      </div>
+
+      <div class="card">
+        <img src="img/image3.jpg" alt="Texas Ranger Hall of Fame">
+        <h3>Texas Ranger Hall of Fame</h3>
+        <p><strong>Cidade:</strong> Waco</p>
+        <p>Museu dedicado aos lendários Texas Rangers e sua história no Velho Oeste.</p>
+      </div>
+
+      <div class="card">
+        <img src="img/image4.webp" alt="Bandera - Cowboy Capital">
+        <h3>Bandera – Cowboy Capital</h3>
+        <p><strong>Cidade:</strong> Bandera</p>
+        <p>Considerada a capital cowboy do mundo, com trilhas a cavalo e ranchos históricos.</p>
+      </div>
+
+      <div class="card">
+        <img src="img/image5.jpg" alt="Fort Davis">
+        <h3>Fort Davis</h3>
+        <p><strong>Cidade:</strong> Fort Davis</p>
+        <p>Um dos fortes militares melhor preservados do século XIX, usado para proteger colonos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mapa">
+    <h2>Mapa Interativo</h2>
+    <div id="map"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 Far West Tours. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
