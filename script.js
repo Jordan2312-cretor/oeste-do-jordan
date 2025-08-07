@@ -55,3 +55,4 @@ pontos.forEach(p => {
   `;
   L.marker(p.coords).addTo(mapa).bindPopup(popup);
 });
+ 
